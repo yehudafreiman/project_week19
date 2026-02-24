@@ -1,0 +1,26 @@
+# Web Framework & API (Ingestion & GridFS Services)
+fastapi
+uvicorn
+python-multipart
+
+# Database & Storage (MongoDB Loader Service)
+pymongo
+motor
+
+# Message Broker (Kafka Services)
+confluent-kafka
+
+# Search & Indexing (Elastic Indexer)
+elasticsearch==9.3.0
+
+# OCR & Image Processing (Ingestion Service)
+pytesseract
+pillow
+
+# Frontend & Dashboard (Streamlit Service)
+streamlit
+pandas
+
+# Utilities & Logging
+python-dotenv
+requests
