@@ -11,7 +11,7 @@ motor
 confluent-kafka
 
 # Search & Indexing (Elastic Indexer)
-elasticsearch==9.3.0
+elasticsearch==8.17.0
 
 # OCR & Image Processing (Ingestion Service)
 pytesseract
